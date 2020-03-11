@@ -187,16 +187,14 @@ Playtesters feel that the health system is necessary for this game setting, as i
 
 ## Reflection on the result of playtesting:
 
-We did not have all the assets props set up in this prototype because of the strength of our laptops' renderer and graphic card. We will be adding in more environmental assets if we are choosing this idea for our final game prototype.
+I thought a health system will improve the game experience for an adventure exploration game as it gives the player an urge to solve the puzzles to go to the next world. After playtesting, I realized that we cannot guess the player's thoughts and just put all the mechanisms we want, we need to consider the validity of the function from an overall perspective and ask for feedback from playtesters.
 
-We had the player start the game at the blacksmith's shop, so we thought they will have a better idea of where the fire is. However, 
+For this prototype, we spent too much time on figuring out the character's movement. As a result, we could not do the designed interactions with the gear(break the crates, push the stone, and climb up the tree). We will have a better time plan and task plan for the next game prototype. I also learned that we need to move on and try something new is it's not working.
 
-no health system
-more space to explore
-turning too fast
-turning speed was too fast
-adjust the size of the box collider
-camera change
-nav mesh - clipping
+We did not have all the assets set up in this prototype because the strengths of our laptops' renderer and graphic card are not strong enough. We will be adding in more environmental assets if we are choosing this idea for our final game prototype. 
+
+We had the player start the game at the blacksmith's shop, so we thought they will have a better idea of where the fire is. However, some of the playtesters feel it might be too easy for them to find the fire as they already know where the fire is.
+
+The character's turning speed was set too high, playtesters had problems controlling the character and pick the items. We will be reducing the turning speed and adjusting the size of the gears' box colliders. We will also be fixing the character clipping by using the navigation mesh function. 
 
 <br>

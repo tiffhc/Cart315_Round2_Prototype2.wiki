@@ -147,7 +147,7 @@ https://assetstore.unity.com/packages/3d/environments/free-medieval-room-131004
 
 Most playtesters gave positive comments for the environment assets. However, some of them think there is too much space for the outer layer than the dungeon. And all of them are interested in go into the dungeon and explore the dungeon. 
 
-Most playtesters mentioned going into the dungeon rather than going to the outer side, this is because we set the game to make the playtesters to think that the dungeon is the main goal of this game. 
+Most playtesters mentioned going into the dungeon rather than going to the outer side of the wall, this is because we set the game to make the playtesters think that the dungeon is the main goal of this game. 
 
 We also received suggestions that we can add our previous game prototype to this scene as another level to the game.
 
@@ -157,15 +157,15 @@ We also received suggestions that we can add our previous game prototype to this
 
 The character size is proportional to the environment. It is at the proper size for exploring this world.
 
-The player's turning speed is too fast, and it's hard to control the player to collect the items. Playtesters suggested using a mouse click instead of a keypress.
+The player's turning speed is too fast, and it's hard to control the player to collect the items. Playtesters suggested using a mouse click instead of a keypress for picking up items.
 
 <br>
 
 ### Message Panels and Visual Cues:
 
-Some playtesters did not realize the inventory UI, they only realized that when we mention that they should collect something.  
+Some playtesters did not realize the inventory UI, they only realized that when we mention that they should collect something. However, most of the playtesters are clear about the functions of inventory UI and the information given by the message panel.
 
-
+Most playtesters focused on the environment and the character first, that can also be the reason why they did not see the inventory at first.
 
 <br>
 
@@ -173,12 +173,20 @@ Some playtesters did not realize the inventory UI, they only realized that when 
 
 Playtesters feel the urge to collect the gear once they collect the first gear.  
 
+
+
+<br>
+
+### Health System:
+
+Playtesters feel that the health system is necessary in this game setting, as it is good to be an exploration game. If we want to have a health system, we need to give it a valid reason why we want to include that.
+
 <br>
 
 ## Reflection on the result of playtesting:
 
 We did not have all the assets props set up in this prototype because of the strength of our laptops' renderer and graphic card. We will be adding in more environmental assets if we are choosing this idea for our final game prototype.
 
-
+We had the player start the game at the blacksmith's shop, so we thought they will have a better idea of where the fire is. However, 
 
 <br>

@@ -4,7 +4,6 @@ For this prototype, we did an open-world adventure exploration game. The player 
 
 <br>
 
-
 ## Implementations and Changes from the previous prototype:
 
 I transferred my previous escape room idea into an open-world puzzle game. The followings are the details of game settings for each layer. The game map can be imagined as an atomic structure (credit to Attack On Titan).
@@ -99,17 +98,27 @@ Tiffany used the terrain and character from her prototype 3.
 
 ## Free Assets used for the environment:
 
--Free Medieval Room
+-Ultimate Low Poly Dungeon by Broken Vector
 
-https://assetstore.unity.com/packages/3d/environments/free-medieval-room-131004
-
-<br>
-
+https://assetstore.unity.com/packages/3d/environments/dungeons/ultimate-low-poly-dungeon-143535
 
 <br>
 
+-Polygon City Pack - Environment and Interior [Free] by Wand and Circles
+
+https://assetstore.unity.com/packages/3d/polygon-city-pack-environment-and-interior-free-101685
 
 <br>
+
+-Medieval Voxels - Blacksmith Demo by Just Us Gamers
+
+https://assetstore.unity.com/packages/3d/props/medieval-voxels-blacksmith-demo-104466
+
+<br>
+
+-Low Poly Megapack - Lite by Terra Nova Creations
+
+https://assetstore.unity.com/packages/3d/environments/low-poly-megapack-lite-136629
 
 ## Design questions:
 

@@ -145,7 +145,7 @@ https://assetstore.unity.com/packages/3d/environments/free-medieval-room-131004
 
 ### Environment:
 
-Most playtesters gave positive comments for the environment assets. However, some of them think there is too much space for the outer layer than the dungeon. And all of them are interested in go into the dungeon and explore the dungeon. 
+Most playtesters gave positive comments for the environment assets as it sets the style of the game. However, some of them think there is too much space for the outer layer than the dungeon. And all of them are interested in go into the dungeon and explore the dungeon. 
 
 Most playtesters mentioned going into the dungeon rather than going to the outer side of the wall, this is because we set the game to make the playtesters think that the dungeon is the main goal of this game. 
 
@@ -157,7 +157,9 @@ We also received suggestions that we can add our previous game prototype to this
 
 The character size is proportional to the environment. It is at the proper size for exploring this world.
 
-The player's turning speed is too fast, and it's hard to control the player to collect the items. Playtesters suggested using a mouse click instead of a keypress for picking up items.
+The player's turning speed is too fast, and it's hard to control the player to collect the items. Playtesters suggested using a mouse click instead of a keypress for picking up items, or maybe an icon will pop up when the player is in the range of special item.
+
+Both the character and the camera have clipping on the environment assets, it affects players' game experience negatively.
 
 <br>
 
@@ -173,13 +175,13 @@ Most playtesters focused on the environment and the character first, that can al
 
 Playtesters feel the urge to collect the gear once they collect the first gear.  
 
-
+Some playtesters said that they explored the environment as they look for the items. And they believe the exploration part and puzzle-solving are equally important in this game setting.
 
 <br>
 
 ### Health System:
 
-Playtesters feel that the health system is necessary in this game setting, as it is good to be an exploration game. If we want to have a health system, we need to give it a valid reason why we want to include that.
+Playtesters feel that the health system is necessary for this game setting, as it is good to be an exploration game. If we want to have a health system, we need to give it a valid reason why we want to include that.
 
 <br>
 
@@ -188,5 +190,13 @@ Playtesters feel that the health system is necessary in this game setting, as it
 We did not have all the assets props set up in this prototype because of the strength of our laptops' renderer and graphic card. We will be adding in more environmental assets if we are choosing this idea for our final game prototype.
 
 We had the player start the game at the blacksmith's shop, so we thought they will have a better idea of where the fire is. However, 
+
+no health system
+more space to explore
+turning too fast
+turning speed was too fast
+adjust the size of the box collider
+camera change
+nav mesh - clipping
 
 <br>

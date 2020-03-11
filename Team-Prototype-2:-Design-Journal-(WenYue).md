@@ -120,6 +120,8 @@ https://assetstore.unity.com/packages/3d/props/medieval-voxels-blacksmith-demo-1
 
 https://assetstore.unity.com/packages/3d/environments/low-poly-megapack-lite-136629
 
+<br>
+
 ## Design questions:
 
 **1. What are the players' expectations of an open-world exploring game?**

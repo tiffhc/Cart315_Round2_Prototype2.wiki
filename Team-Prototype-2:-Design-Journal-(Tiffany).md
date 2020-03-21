@@ -1,6 +1,6 @@
 Welcome to the Cart315-Prototype1 Round 2 (team) wiki!
 
-# Design journal for my prototype 1 - 11/03/2020
+# Design journal for my prototype 2 - 11/03/2020
 ### Pre-Playtesting
 
 ## Thought process for how previous playtest results from individual prototypes inform the design of the prototype
@@ -11,7 +11,7 @@ For this week's prototype, we decided to incorporate the following elements of o
 
 * From Wenyue's prototype: We incorporated the pickup mechanic as well as the inventory HUD UI for players to refer to when finding items. 
 
-We aimed to create an open world adventure puzzle-solving  game. 
+We aimed to create an open world adventure puzzle-solving game. 
 
 ## Design question to be answered by the prototype
 
